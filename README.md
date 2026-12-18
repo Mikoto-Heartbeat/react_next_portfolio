@@ -1,7 +1,5 @@
 # AI Engineer Portfolio (Next.js)
 
-深いターコイズ × ホワイトの1ページ・ポートフォリオ。スクロール連動の写真演出つき。
-
 ## 起動
 
 ```bash
