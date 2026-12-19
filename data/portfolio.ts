@@ -108,7 +108,7 @@ export const projects: Project[] = [
       "人工筋肉「エアサポ」を、子育ての負担を軽くするために使えないか。触ったことのない分野でしたが、調べて試すところから企画を形にしました。",
     tags: ["人工筋肉", "プロトタイピング", "企画"],
     traits: ["challenge", "curiosity"],
-    photo: { src: "/images/nke.png", alt: "母と子ども" },
+    photo: { src: "/images/NKE.png", alt: "母と子ども" },
     caseStudy: {
       challenge: "人工筋肉エアサポの用途は BtoB 向けに限られていて、一般の消費者には合っていなかった。",
       approach: "技術を調べて試し、子育ての場面と照らし合わせて、「育児 × エアサポ」という使い方を提案しました。",
